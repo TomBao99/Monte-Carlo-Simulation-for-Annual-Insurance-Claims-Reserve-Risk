@@ -30,8 +30,8 @@ Each of the **10,000 simulated years** models claim generation and cost aggregat
 | **Claim Frequency** | $\text{Binomial}(n=400, p=0.04)$ | Number of claims filed in a given year |
 | **Totaled Vehicle Frequency** | $\text{Binomial}(n=\text{claims}, p=0.30)$ | Subset of claims resulting in a total loss |
 | **Repairable Vehicle Frequency** | $\text{Total Claims} - \text{Totaled Claims}$ | Subset of claims requiring standard repairs |
-| **Totaled Vehicle Severity** | $\text{Triangular}(\$3,000, \$15,000, \$35,000)$ | Cost distribution (min, mode, max) per totaled vehicle |
-| **Repair Severity** | $\text{Normal}(\mu=\$2,000, \sigma=\$400)$ | Cost distribution per repairable claim |
+| **Totaled Vehicle Severity** | Triangular($3,000, $15,000, $35,000) | Cost distribution (min, mode, max) per totaled vehicle |
+| **Repair Severity** | Normal($\mu = \$2,000,\ \sigma = \$400$) | Cost distribution per repairable claim |
 
 
 ---
