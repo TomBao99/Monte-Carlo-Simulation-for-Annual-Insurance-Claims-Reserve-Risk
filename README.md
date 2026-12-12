@@ -1,1 +1,1 @@
-# Python
+# Headline: Monte Carlo Simulation for Annual Insurance Claims & Reserve Risk Summary: Built a 10,000-iteration Monte Carlo simulation in Python (NumPy, random, statistics, Matplotlib) to model claim frequency, total-loss vs. repair severity, confidence intervals on annual claims, and reserve thresholds needed to cover tail losses
