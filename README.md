@@ -78,7 +78,7 @@ print(f"90% Confidence Interval: ({lcl:.4f}, {ucl:.4f})")
 
 ---
 ## Conclusion
-```
-Across 10,000 simulated years, annual claims average $107,007, while maintaining at least $182,000 in capital reserves ensures a 95% probability of covering severe tail-risk losses
-```
+
+**Across 10,000 simulated years, annual claims average $107,007, while maintaining at least $182,000 in capital reserves ensures a 95% probability of covering severe tail-risk losses**
+
 
