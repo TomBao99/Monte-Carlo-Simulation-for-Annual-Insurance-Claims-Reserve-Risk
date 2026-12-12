@@ -33,32 +33,10 @@ Each of the **10,000 simulated years** models claim generation and cost aggregat
 | **Totaled Vehicle Severity** | $\text{Triangular}(\$3,000, \$15,000, \$35,000)$ | Cost distribution (min, mode, max) per totaled vehicle |
 | **Repair Severity** | $\text{Normal}(\mu=\$2,000, \sigma=\$400)$ | Cost distribution per repairable claim |
 
----
-
-## 📈 1. Histogram Visualization
-
-*(Upload your saved chart as `claims_histogram.png` to your repository so it renders right below)*
-
-![Simulated Annual Insurance Claims Cost](claims_histogram.png)
-
-```python
-import matplotlib.pyplot as plt
-
-plt.figure(figsize=(10, 5), dpi=300)
-plt.hist(sample, bins=35, color="#2563EB", edgecolor="#1E3A8A", alpha=0.85, label="Simulated Claims")
-plt.axvline(x=182000, color="#EF4444", linestyle="--", linewidth=2, label="95% Reserve Threshold ($182,000)")
-plt.title("Simulated Annual Insurance Claims Cost (10,000 Trials)", fontsize=12, fontweight="bold")
-plt.xlabel("Total Annual Claims Cost ($)", fontsize=10)
-plt.ylabel("Frequency", fontsize=10)
-plt.legend()
-plt.tight_layout()
-plt.savefig("claims_histogram.png", dpi=300, bbox_inches="tight")
-plt.show()
-```
 
 ---
 
-## 📐 2. Mean & 95% Confidence Interval
+## 📐 1. Mean & 95% Confidence Interval
 
 ```python
 import statistics as st
@@ -79,7 +57,7 @@ print(f"95% Confidence Interval: (${lcl:,.2f}, ${ucl:,.2f})")
 
 ---
 
-## 🛡️ 3. Tail-Risk Probability & Reserve Adequacy
+## 🛡️ 2. Tail-Risk Probability & Reserve Adequacy
 
 ```python
 # Probability of annual claims exceeding $160,000
@@ -100,15 +78,4 @@ print(f"90% Confidence Interval: ({lcl:.4f}, {ucl:.4f})")
 
 ---
 
-## 🚀 How to Run
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
-   ```
-2. Install dependencies and run the simulation:
-   ```bash
-   pip install numpy matplotlib
-   python monte_carlo_claims.py
-   ```
